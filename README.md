@@ -1,3 +1,5 @@
+Concluded, see https://github.com/zdenekgebauer/dosiero, https://github.com/zdenekgebauer/dosiero-php
+
 # PHP server connector for GST Browser
 
 Server side part of gstbrowser (filemanager for TinymCE, CKEditor and web apps,
